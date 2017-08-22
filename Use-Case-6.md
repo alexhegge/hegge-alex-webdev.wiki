@@ -1,0 +1,3 @@
+Use Case 6 - Provide URL to GitHub Wiki with DETAILED Instructions to test profile view providing access to user information and access to all data related to the user, e.g., summary list of users being followed, summary list of articles/posts/reviews written by the user, etc.
+
+From the user's profile page a user can then click on "Brewery Collections" which will show all of that user's favorite breweries.
