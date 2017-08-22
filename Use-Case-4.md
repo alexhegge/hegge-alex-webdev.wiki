@@ -1,0 +1,3 @@
+Use Case 4 - Provide URL to GitHub Wiki with DETAILED Instructions to test searching a third party API and display summary results use case, e.g., search for movies, recipes, sports team, jobs, non profit organizations, and display a summarized list of results
+
+The API I used allows for a logged in user as well as an anonymous user to search for breweries by name and receive a summary list of results based on the search. The user can then get more details of the brewery when they click on the name wanted.
