@@ -1,0 +1,3 @@
+Use Case 5 - Provide URL to GitHub Wiki with DETAILED Instructions to test detail view of a search result, e.g., click on a particular movie, recipe, sports team, job, non profit organization, and display a detailed view of the domain object that merges remote data from API with local data in local database
+
+Once the user searches a brewery, he or she can then click on the name of a brewery which will bring the user to a new page of details of that brewery. 
